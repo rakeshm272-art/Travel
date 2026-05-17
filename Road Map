@@ -1,0 +1,362 @@
+HOTELBEDS FULL DYNAMIC OTA WEBSITE ROADMAP
+(Daywise Step-by-Step Plan)
+
+Aapka target:
+
+MakeMyTrip / Goibibo type
+Hotel Booking Website + App
+
+using:
+
+Hotelbeds API
+React
+Node.js
+MongoDB
+TOTAL ROADMAP
+PHASES
+Phase	Duration
+Foundation	3 Days
+Backend APIs	5 Days
+Frontend UI	5 Days
+Booking System	4 Days
+Admin Panel	4 Days
+Deployment	2 Days
+TOTAL
+20–25 DAYS
+
+Agar daily 5–8 hours kaam karoge.
+
+PHASE 1 — FOUNDATION
+DAY 1 → PROJECT SETUP
+Install Required Software
+Install:
+Node.js
+VS Code
+MongoDB
+Postman
+Git
+
+Official websites:
+
+Node.js
+MongoDB
+VS Code
+Git
+Postman
+Create Project Structure
+travel-app/
+   client/
+   server/
+Create React App
+npm create vite@latest
+Backend Setup
+npm init -y
+npm install express axios cors dotenv mongoose crypto
+DAY 2 → HOTELBEDS AUTHENTICATION
+Learn:
+
+✅ API Key
+✅ Secret
+✅ Signature
+
+Build:
+
+✅ Signature Generator
+✅ Status API test
+
+Endpoint:
+
+/status
+Goal
+
+Aapka backend successfully Hotelbeds se connect ho jana chahiye.
+
+DAY 3 → GITHUB + PROJECT STRUCTURE
+Learn GitHub
+
+Create repository:
+
+GitHub
+
+Push Project
+
+Commands:
+
+git init
+git add .
+git commit -m "first commit"
+git branch -M main
+git remote add origin YOUR_REPO
+git push -u origin main
+PHASE 2 — BACKEND DEVELOPMENT
+DAY 4 → HOTEL SEARCH API
+Build:
+/search-hotels
+Use:
+/hotels
+
+Hotelbeds API.
+
+Features
+
+✅ Destination
+✅ Checkin
+✅ Checkout
+✅ Adults
+✅ Children
+
+DAY 5 → DESTINATION SEARCH
+Build:
+/search-destination
+Learn:
+
+Destination codes
+
+Example:
+
+PAR = Paris
+DXB = Dubai
+BOM = Mumbai
+DAY 6 → HOTEL DETAILS API
+Build:
+/hotel-details/:id
+Use:
+
+Hotel Content API
+
+Show:
+
+✅ Images
+✅ Description
+✅ Facilities
+✅ Address
+
+DAY 7 → CHECKRATES API
+Learn:
+rateKey
+recheck
+Build:
+/check-rates
+Goal
+
+Final price confirm karna.
+
+DAY 8 → BOOKINGS API
+Build:
+/confirm-booking
+Send:
+
+✅ Guest details
+✅ rateKey
+
+Goal
+
+Booking successful hona chahiye.
+
+PHASE 3 — FRONTEND DEVELOPMENT
+DAY 9 → HOMEPAGE DESIGN
+Build:
+
+✅ Hero section
+✅ Search form
+✅ Popular destinations
+
+Tech
+
+React + Tailwind CSS
+
+DAY 10 → SEARCH PAGE
+Build:
+/search-results
+Show:
+
+✅ Hotel cards
+✅ Price
+✅ Rating
+✅ Images
+
+DAY 11 → HOTEL DETAILS PAGE
+Build:
+/hotel/:id
+Show:
+
+✅ Images gallery
+✅ Rooms
+✅ Amenities
+✅ Policies
+
+DAY 12 → ROOM SELECTION
+Build:
+
+✅ Select Room
+✅ Save rateKey
+
+DAY 13 → CHECKOUT PAGE
+Build:
+/checkout
+Features
+
+✅ Guest details
+✅ Contact info
+✅ Price summary
+
+PHASE 4 — PAYMENT + BOOKING
+DAY 14 → RAZORPAY INTEGRATION
+
+Use:
+
+Razorpay
+
+Build
+
+✅ Payment gateway
+✅ Payment success page
+
+DAY 15 → FINAL BOOKING
+Flow
+Payment Success
+↓
+/bookings
+↓
+Booking Confirmed
+DAY 16 → BOOKING CONFIRMATION PAGE
+Show
+
+✅ Booking ID
+✅ Voucher
+✅ Hotel details
+✅ Download invoice
+
+DAY 17 → EMAIL SYSTEM
+Build
+
+Send:
+
+✅ Booking confirmation email
+✅ Voucher email
+
+Use:
+
+Nodemailer
+
+PHASE 5 — ADMIN PANEL
+DAY 18 → ADMIN LOGIN
+Build:
+
+✅ Admin authentication
+✅ Protected routes
+
+DAY 19 → BOOKINGS MANAGEMENT
+Admin Features
+
+✅ View bookings
+✅ Cancel bookings
+✅ Search users
+
+DAY 20 → CMS + DESTINATIONS
+Add:
+
+✅ Banners
+✅ Destinations
+✅ Offers
+✅ SEO pages
+
+PHASE 6 — DEPLOYMENT
+DAY 21 → BACKEND DEPLOY
+
+Deploy Node.js:
+
+Render
+Railway
+DAY 22 → FRONTEND DEPLOY
+
+Deploy React:
+
+Vercel
+DAY 23 → DOMAIN + SSL
+
+Buy domain:
+
+GoDaddy
+Namecheap
+DAY 24 → TESTING
+Test:
+
+✅ Search
+✅ Booking
+✅ Payment
+✅ Cancellation
+✅ Mobile responsive
+
+DAY 25 → LIVE WEBSITE 🎉
+
+Your OTA goes live.
+
+AFTER COMPLETION
+ADD MORE APIs
+
+Later you can add:
+
+✅ Flights
+✅ Activities
+✅ Transfers
+✅ Visa
+✅ Insurance
+
+RECOMMENDED TECH STACK
+Purpose	Tech
+Frontend	React
+Styling	Tailwind CSS
+Backend	Node.js
+Database	MongoDB
+Payment	Razorpay
+Hosting	Vercel + Render
+MOST IMPORTANT ADVICE
+START SIMPLE
+
+Pehle sirf:
+
+Search Hotels
+↓
+View Hotel
+↓
+Book Hotel
+
+working karo.
+
+Baad me:
+
+Admin Panel
+Coupons
+Wallet
+Markup
+B2B System
+
+add karna.
+
+BEST DEVELOPMENT ORDER
+Backend First
+↓
+Frontend
+↓
+Payment
+↓
+Booking
+↓
+Admin
+↓
+Deployment
+YOUR FIRST 3 DAY TARGET
+Day 1
+
+✅ Setup
+
+Day 2
+
+✅ Authentication
+
+Day 3
+
+✅ Hotel Search Working
+
+Agar ye ho gaya → project successfully start ho gaya 🚀
